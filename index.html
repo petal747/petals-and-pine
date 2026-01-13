@@ -1,0 +1,107 @@
+<!-- Multi-page crochet business website (HTML/CSS/JS)
+     Pages included: index.html, about.html, services.html, gallery.html, contact.html
+     You can split these into separate files with the same header/footer.
+-->
+
+<!-- ================= index.html (HOME) ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petals & Pine | Handmade Crochet Flowers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff7fb;
+      --primary:#c46aa3;
+      --secondary:#7a3b64;
+      --accent:#f2c1da;
+      --dark:#2a1b23;
+      --light:#ffffff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Poppins,system-ui;background:var(--bg);color:var(--dark);line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    header{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);z-index:10}
+    .nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem}
+    .brand{font-family:'Playfair Display';font-size:1.6rem;font-weight:700;color:var(--secondary)}
+    .menu a{margin-left:1.2rem;font-weight:500}
+    .menu a:hover{color:var(--primary)}
+    .hero{max-width:1200px;margin:3rem auto;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:0 1.5rem}
+    .hero h1{font-family:'Playfair Display';font-size:3rem;color:var(--secondary)}
+    .hero p{margin:1rem 0 1.5rem}
+    .btn{display:inline-block;background:var(--primary);color:white;padding:.8rem 1.6rem;border-radius:30px;font-weight:500}
+    .btn.alt{background:transparent;border:2px solid var(--primary);color:var(--primary);margin-left:.8rem}
+    .hero-card{background:var(--light);border-radius:22px;padding:1.5rem;box-shadow:0 20px 40px rgba(0,0,0,.08)}
+    .features{max-width:1200px;margin:4rem auto;padding:0 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+    .feature{background:var(--light);border-radius:18px;padding:1.6rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+    .feature h3{color:var(--secondary);margin-bottom:.5rem}
+    footer{background:var(--secondary);color:white;margin-top:4rem}
+    footer .inner{max-width:1200px;margin:auto;padding:2rem 1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap}
+    footer p{opacity:.9}
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .features{grid-template-columns:1fr}
+      .hero h1{font-size:2.3rem}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">Petals & Pine</div>
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Flowers</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Handmade Crochet Flowers That Never Fade</h1>
+    <p>Delicate, sustainable crochet flower arrangements made with love. Perfect for gifts, home décor, weddings, and special moments.</p>
+    <a href="gallery.html" class="btn">View Collection</a>
+    <a href="contact.html" class="btn alt">Custom Order</a>
+  </div>
+  <div class="hero-card">
+    <h3>Why Crochet Flowers?</h3>
+    <p>✔ Long-lasting & eco-friendly<br>✔ Handmade with premium yarn<br>✔ Fully customizable colors & styles</p>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <h3>Custom Bouquets</h3>
+    <p>Choose your favorite flowers, colors, and size — crafted just for you.</p>
+  </div>
+  <div class="feature">
+    <h3>Perfect Gifts</h3>
+    <p>Ideal for birthdays, anniversaries, Valentine’s Day, and weddings.</p>
+  </div>
+  <div class="feature">
+    <h3>Handmade With Care</h3>
+    <p>Every piece is crocheted by hand with attention to detail.</p>
+  </div>
+</section>
+
+<footer>
+  <!-- Contact Info -->
+  <div style="padding:1rem 1.5rem;max-width:1200px;margin:auto">
+    <p>📸 Instagram: @petalsandpine__</p>
+    <p>💬 WhatsApp: +977 9766846893</p>
+    <p>📧 Email: petalsandpine2024@gmail.com</p>
+  </div>
+  <div class="inner">
+    <p>© 2026 Petals & Pine Crochet</p>
+    <p>Handmade crochet flower business — Petals & Pine</p>
+  </div>
+</footer>
+</body>
+</html>
